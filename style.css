@@ -1,0 +1,43 @@
+body{
+  margin: 0;
+  background-color: #f68323;
+  font-family: Georgia, serif;
+  color: #ffffff;
+}
+#header{
+  background-color: #ffffff;
+  text-align: center;
+  padding: 40px 20px;
+  color: #f68323;
+}
+#footer p {
+  margin: 6px 0;
+}
+.category {
+  padding: 50px 20px;
+}
+#MEALS {
+  background-color: #c61f32;
+}
+#MEALS h2,
+#MEALS .price{
+  color: #ffffff;
+}
+#mains {
+  background-color: #c61f32;
+}
+#mains h2,
+#mains .price{
+  color: #f68323;
+}
+#desserts {
+  background-color: #f68323;
+}
+#desserts h2,
+#desserts .price {
+  color: #ffffff;
+}
+.category h2,
+.category ul{
+  max-width: 600px;
+}
